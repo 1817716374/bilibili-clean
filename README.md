@@ -27,19 +27,20 @@
 
 ## 下载
 
-最新版本：
+最新版本：v1.0.1
 
-[下载 APK](https://github.com/1817716374/bilibili-clean/releases/download/v1.0.0/bilibili-clean-v1.0.0.apk)
+[下载 APK](https://github.com/1817716374/bilibili-clean/releases/download/v1.0.1/bilibili-clean-v1.0.1.apk)
 
 文件校验：
 
 ```text
-SHA-256: F4768561E0F70444E79BB80B933A97CFBF8E6D55466E123C4A0E384B3E6E1AED
+SHA-256: E339D2F6F484F9095EC192B177864FB5BEB35C8453648E23DEAE4CA8F647A75B
 ```
+
+版本变化请参阅 [更新日志](CHANGELOG.md)。
 
 ## 说明
 
 本项目为个人学习与自用整理版本，非官方客户端，与哔哩哔哩官方无关。
 
 软件包名已独立处理，可以和原版哔哩哔哩同时安装。
-
