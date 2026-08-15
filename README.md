@@ -14,6 +14,7 @@
 - 过滤竖屏模式中的直播
 - 过滤竖屏模式中带 UP 主置顶评论跳转链接的视频
 - 过滤竖屏模式中已拉黑 UP 主的视频
+- 隐藏横屏视频播放页下方的广告内容
 
 ## 设置入口
 
@@ -27,14 +28,14 @@
 
 ## 下载
 
-最新版本：v1.0.1
+最新版本：v1.0.2
 
-[下载 APK](https://github.com/1817716374/bilibili-clean/releases/download/v1.0.1/bilibili-clean-v1.0.1.apk)
+[下载 APK](https://github.com/1817716374/bilibili-clean/releases/download/v1.0.2/bilibili-clean-v1.0.2.apk)
 
 文件校验：
 
 ```text
-SHA-256: E339D2F6F484F9095EC192B177864FB5BEB35C8453648E23DEAE4CA8F647A75B
+SHA-256: 8C1E1F9D2B3AB1DA0D070D63AA90DF018E0586B7B3B5AC7718707067EB3DC4CD
 ```
 
 版本变化请参阅 [更新日志](CHANGELOG.md)。
